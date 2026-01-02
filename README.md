@@ -246,6 +246,12 @@
 ### 生产管理
 
 ![生产管理](./screenshots/production.png)
+![生产管理](./screenshots/production_new.png)
+![生产管理](./screenshots/task.png)
+![生产管理](./screenshots/production_report.png)
+![生产管理](./screenshots/production_report2.png)
+![生产管理](./screenshots/production_wage.png)
+![生产管理](./screenshots/production_total.png)
 
 生产管理模块实现全流程数字化管理：
 - 生产计划与工单管理
@@ -255,8 +261,14 @@
 
 ### 基础资料管理
 
-![基础资料](./screenshots/basedata.png)
-
+![基础资料](./screenshots/materialspng.png)
+![基础资料](./screenshots/suppliers.png)
+![基础资料](./screenshots/boms.png)
+![基础资料](./screenshots/stage.png)
+![基础资料](./screenshots/stage_add.png)
+![基础资料](./screenshots/process-templates.png)
+![基础资料](./screenshots/process-templates_edit.png)
+![基础资料](./screenshots/process-templates_select.png)
 基础资料模块维护系统核心主数据：
 - 物料管理
 - BOM 管理与配方维护
@@ -265,7 +277,10 @@
 
 ### 库存管理
 
-![库存管理](./screenshots/inventory.png)
+![库存管理](./screenshots/stock.png)
+![库存管理](./screenshots/inbound.png)
+![库存管理](./screenshots/inbound_add.png)
+![库存管理](./screenshots/outbound.png)
 
 库存管理模块实现精细化库存控制：
 - 实时库存查询
@@ -275,7 +290,10 @@
 
 ### 采购管理
 
-![采购管理](./screenshots/purchase.png)
+![采购管理](./screenshots/requisitions.png)
+![采购管理](./screenshots/orders.png)
+![采购管理](./screenshots/purchase-receipts.png)
+![采购管理](./screenshots/purchase-reports.png)
 
 采购管理模块支持完整采购流程：
 - 采购申请与审批
@@ -285,7 +303,10 @@
 
 ### 销售管理
 
-![销售管理](./screenshots/sales.png)
+![销售管理](./screenshots/sales_orders.png)
+![销售管理](./screenshots/sales_orders_new.png)
+![销售管理](./screenshots/sales_orders_cust.png)
+![销售管理](./screenshots/sales_statistics.png)
 
 销售管理模块实现销售全流程管理：
 - 销售订单与报价管理
@@ -295,7 +316,11 @@
 
 ### 财务管理
 
-![财务管理](./screenshots/finance.png)
+![财务管理](./screenshots/invoices.png)
+![财务管理](./screenshots/payments.png)
+![财务管理](./screenshots/assets.png)
+![财务管理](./screenshots/revenue.png)
+
 
 财务管理模块提供业财一体化解决方案：
 - 应收应付账款管理
@@ -305,8 +330,8 @@
 
 ### 质量管理
 
-![质量管理](./screenshots/quality.png)
-
+![质量管理](./screenshots/incoming.png)
+![质量管理](./screenshots/incoming_detail.png)
 质量管理模块确保产品质量可控：
 - 来料检验（IQC）
 - 成品检验（FQC）
@@ -315,7 +340,9 @@
 
 ### 人力资源管理
 
-![人力资源管理](./screenshots/hr.png)
+![人力资源管理](./screenshots/staff.png)
+![人力资源管理](./screenshots/attendance.png)
+
 
 人力资源管理模块实现人事数字化：
 - 员工档案管理
@@ -325,7 +352,9 @@
 
 ### 系统管理
 
-![系统管理](./screenshots/system.png)
+![系统管理](./screenshots/departments.png)
+![系统管理](./screenshots/roles.png)
+![系统管理](./screenshots/roles_power.png)
 
 系统管理模块提供完整系统配置：
 - 用户与角色管理
@@ -532,7 +561,7 @@ MIT License
 
 ---
 
-## 📞 联系方式
+## 📞 联系方式 微信:15323336905 qq:47494714
 
 - 项目地址：[GitHub Repository]
 - 问题反馈：[Issues]
