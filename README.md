@@ -438,9 +438,12 @@ frontend/
 ```
 
 ---
+## 演示地址
+[https://mes.szaixian.com/](https://mes.szaixian.com/)
+demo:123456
 
 ## 🚀 快速开始
-
+### 
 ### 环境要求
 
 | 软件 | 版本要求 |
