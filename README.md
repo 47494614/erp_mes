@@ -234,7 +234,7 @@
 ### 系统首页 - 数据看板
 
 ![数据看板](./screenshots/dashboard.png)
-
+(./screenshots/dashboard1.png)
 数据看板提供企业运营数据的综合展示：
 - 生产概览统计
 - 库存预警提示
